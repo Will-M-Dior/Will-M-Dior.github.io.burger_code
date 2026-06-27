@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="http://fonts.googleapis.com/css?family=Holtwood+One+SC" type="text/css">
+    <title>BurgerCode</title>
+</head>
+
+<body>
+    <div class="container site">
+        <h1 class="text-logo"><span class="glyphicon glyphicon-cutlery"></span>Burger Code <span
+                class="glyphicon glyphicon-cutlery"></span>
+        </h1>
+
+        <nav>
+            <ul class="nav nav-pills">
+                <li role="presentation" class="active"><a href="#1" data-toggle="tab">Menu</a></li>
+                <li role="presentation"><a href="#2" data-toggle="tab">Burger</a></li>
+                <li role="presentation"><a href="#3" data-toggle="tab">Snacks</a></li>
+                <li role="presentation"><a href="#4" data-toggle="tab">Salades</a></li>
+                <li role="presentation"><a href="#5" data-toggle="tab">Boissons</a></li>
+                <li role="presentation"><a href="#6" data-toggle="tab">plats Camerounais</a></li>
+                <div class="panier"><span id="compteur">0</span></div>
+            </ul>
+        </nav>
+        <div class="tab-content">
+
+            <div class="tab-pane active" id="1">
+                <div class="row">
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="m1.png" alt="...">
+                            <div class="price">8.90 €</div>
+                            <div class="caption">
+                                <h4>Menu Classique</h4>
+                                <p>Sandwich: Burger, Salade, Tomate, Cornichon + Frites +Boissons</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="m2.png" alt="...">
+                            <div class="price">9.00 €</div>
+                            <div class="caption">
+                                <h4>Menu Classique VIP</h4>
+                                <p>Sandwich: Burger, Double Salade, Tomate, Cornichon + Frites +Boissons</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="m3.png" alt="...">
+                            <div class="price">11.90 €</div>
+                            <div class="caption">
+                                <h4>Menu Classique Double VIP</h4>
+                                <p>Sandwich: Burger,Double Salade, Tomate, Cornichon + Frites + deux Boissons</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="m4.png" alt="...">
+                            <div class="price">18.90 €</div>
+                            <div class="caption">
+                                <h4>Menu Special</h4>
+                                <p>Sandwich: Double Burger, Double Salade, Tomate, Cornichon + Frites + Double Boissons, Detente
+                                </p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="m5.png" alt="...">
+                            <div class="price">20.00 €</div>
+                            <div class="caption">
+                                <h4>Menu Special VIP</h4>
+                                <p>Sandwich: Triple Burger,Double Salade, Tomate, Cornichon + Frites + Double Boissons, Detente
+                                </p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="m6.png" alt="...">
+                            <div class="price">40.00 €</div>
+                            <div class="caption">
+                                <h4>Menu Special VVVIP </h4>
+                                <p>Sandwich: Triple Burger,Triple Salade, Tomate, double Cornichon + Frites + Triple Boissons, Detente
+                                </p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane active" id="2">
+                <div class="row">
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="b1.png" alt="...">
+                            <div class="price">5.00 €</div>
+                            <div class="caption">
+                                <h4>Burger Classique</h4>
+                                <p>Sandwich: Burger, Salade, Tomate</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="b2.png" alt="...">
+                            <div class="price">5.90 €</div>
+                            <div class="caption">
+                                <h4>Burger Classique VIP</h4>
+                                <p>Sandwich: Double Burger, Salade, Tomate</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="b3.png" alt="...">
+                            <div class="price">8.00 €</div>
+                            <div class="caption">
+                                <h4>Burger Double Classique VIP</h4>
+                                <p>Sandwich: Double Burger, Double Salade, Tomate</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="b4.png" alt="...">
+                            <div class="price">15.00 €</div>
+                            <div class="caption">
+                                <h4>Burger Sepcial</h4>
+                                <p>Sandwich: Double Burger, Double Salade, Double Tomate, Detente</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="b5.png" alt="...">
+                            <div class="price">17.90 €</div>
+                            <div class="caption">
+                                <h4>Burger Sepcial VIP</h4>
+                                <p>Sandwich: Triple Burger, Double Salade, Double Tomate, Detente</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="b6.png" alt="...">
+                            <div class="price">25.00 €</div>
+                            <div class="caption">
+                                <h4>Burger Sepcial VIP</h4>
+                                <p>Sandwich: Triple Burger, Triple Salade, Double Tomate, Detente</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane active" id="3">
+                <div class="row">
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="s1.png" alt="...">
+                            <div class="price">10.00 €</div>
+                            <div class="caption">
+                                <h4>Frites Classique</h4>
+                                <p>Sandwich: Frites simples</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="s2.png" alt="...">
+                            <div class="price">10.50 €</div>
+                            <div class="caption">
+                                <h4>Frites Classique VIP</h4>
+                                <p>Sandwich: Frites simples circulaire + assaisonnement style spagnol</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="s3.png" alt="...">
+                            <div class="price">11.50 €</div>
+                            <div class="caption">
+                                <h4>Frites Double Classique VIP</h4>
+                                <p>Sandwich: Frites simples en Donots + assaisonnement style francais</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="s4.png" alt="...">
+                            <div class="price">15.50 €</div>
+                            <div class="caption">
+                                <h4>Frites Special</h4>
+                                <p>Sandwich: Frites en Donots avec salades style germanique</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="s5.png" alt="...">
+                            <div class="price">17.50 €</div>
+                            <div class="caption">
+                                <h4>Frites Special VIP</h4>
+                                <p>Sandwich: Frites en Donots brinit et rougie avec salades style germanique</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane active" id="4">
+                <div class="row">
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="sa3.png" alt="...">
+                            <div class="price">3.90 €</div>
+                            <div class="caption">
+                                <h4>Salade Classique</h4>
+                                <p>Sandwich: Salade, Tomate</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="sa4.png" alt="...">
+                            <div class="price">4.90 €</div>
+                            <div class="caption">
+                                <h4>Salade Classique VIP</h4>
+                                <p>Sandwich: Salade, Tomate, Tarte</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="sa4.png" alt="...">
+                            <div class="price">5.90 €</div>
+                            <div class="caption">
+                                <h4>Salade Double Classique VIP</h4>
+                                <p>Sandwich: Salade, Tomate, Tarte et mayonnaise</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="sa2.png" alt="...">
+                            <div class="price">8.90 €</div>
+                            <div class="caption">
+                                <h4>Salade Special</h4>
+                                <p>Sandwich: Salade, Tomate, Tarte + bol de confiture</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="sa2.png" alt="...">
+                            <div class="price">10.90 €</div>
+                            <div class="caption">
+                                <h4>Salade Special VIP</h4>
+                                <p>Sandwich: Salade, Tomate, Tarte et mayonnaise + bol de confiture</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane active" id="5">
+                <div class="row">
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="bo1.png" alt="...">
+                            <div class="price">1.00 €</div>
+                            <div class="caption">
+                                <h4>Boissons</h4>
+                                <p>Coca Cola simple</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="bo2.png" alt="...">
+                            <div class="price">1.50 €</div>
+                            <div class="caption">
+                                <h4>Boissons</h4>
+                                <p>Coca Cola Light</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="bo3.png" alt="...">
+                            <div class="price">1.50 €</div>
+                            <div class="caption">
+                                <h4>Boissons</h4>
+                                <p>Coca Cola Zero</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="bo4.png" alt="...">
+                            <div class="price">1.00 €</div>
+                            <div class="caption">
+                                <h4>Boissons</h4>
+                                <p>Fanta</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="bo5.png" alt="...">
+                            <div class="price">1.00 €</div>
+                            <div class="caption">
+                                <h4>Boissons</h4>
+                                <p>Sprite</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="bo6.png" alt="...">
+                            <div class="price">1.00 €</div>
+                            <div class="caption">
+                                <h4>Boissons</h4>
+                                <p>Nesttle</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane active" id="6">
+                <div class="row">
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="p2.png" alt="...">
+                            <div class="price">15.90 €</div>
+                            <div class="caption">
+                                <h4>Riz</h4>
+                                <p>Riz doree et pili + Croquette</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="p3.png" alt="...">
+                            <div class="price">15.90 €</div>
+                            <div class="caption">
+                                <h4>Eru</h4>
+                                <p>Eru avec peau</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="p4.png" alt="...">
+                            <div class="price">20.90 €</div>
+                            <div class="caption">
+                                <h4>Sauce jaue</h4>
+                                <p>Plantain Sauce Jaune, CousCouzs</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="p5.png" alt="...">
+                            <div class="price">15.90 €</div>
+                            <div class="caption">
+                                <h4>Coquis blanc </h4>
+                                <p>Riz doree + coquis blanc</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-4">
+                        <div class="thumbnail">
+                            <img src="p1.png" alt="...">
+                            <div class="price">25.90 €</div>
+                            <div class="caption">
+                                <h4>Poulet</h4>
+                                <p>Poulet frit + confiture</p>
+                                <a href="#" class="btn btn-order" role="button"><span
+                                        class="glyphicon glyphicon-shopping-cart"></span> Commander</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
